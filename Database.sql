@@ -718,7 +718,7 @@ CREATE TABLE `website_settings` (
   `favicon` varchar(255) DEFAULT 'newassets/images/favicon.png',
   `contact_email` varchar(255) DEFAULT 'info@pay.garudhub.in',
   `contact_phone` varchar(20) DEFAULT '+91 6200218694',
-  `contact_address` text DEFAULT 'Delhi, India',
+  `contact_address` text DEFAULT NULL,
   `recaptcha_site_key` varchar(255) DEFAULT '6LcAbAgsAAAAAJ7cvR1PpoyHlChULeDsxaTZFtd-',
   `recaptcha_secret_key` varchar(255) DEFAULT '6LcAbAgsAAAAAB-2p85-_YLSWSQWAuhHiUGkb7dQ',
   `smtp_host` varchar(255) DEFAULT 'smtp.hostinger.com',
